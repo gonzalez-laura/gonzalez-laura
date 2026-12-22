@@ -13,7 +13,7 @@ Spanish citizen (EU) · Spanish, English, Italian<br>
 
 | Project | Type | Bottom line | Files |
 |---|---|---|---|
-| [**Dorman Products (DORM)**](https://github.com/gonzalez-laura/dorman-equity-research) | Equity research initiation, Dec 2026 (co-authored with Federico Bertagna) | **Hold, PT $127 (−7%).** Best-in-class margins are already in the price, and FY2026 EPS is flattered by a one-off tariff refund. | [Report (PDF)](https://github.com/gonzalez-laura/dorman-equity-research/blob/main/report/Dorman-Products-DORM-Initiation-Dec-2026.pdf) · [Model (Excel)](https://github.com/gonzalez-laura/dorman-equity-research/blob/main/model/Dorman-Products-DORM-Model-Dec-2026.xlsx) |
+| [**Dorman Products (DORM)**](https://github.com/gonzalez-laura/dorman-equity-research) | Equity research report, Dec 2026 (co-authored with Federico Bertagna) | **Hold, PT $127 (−7%).** Best-in-class margins are already in the price, and FY2026 EPS is flattered by a one-off tariff refund. | [Report (PDF)](https://github.com/gonzalez-laura/dorman-equity-research/blob/main/report/Dorman-Products-DORM-Equity-Research-Dec-2026.pdf) · [Model (Excel)](https://github.com/gonzalez-laura/dorman-equity-research/blob/main/model/Dorman-Products-DORM-Model-Dec-2026.xlsx) |
 
 ---
 
